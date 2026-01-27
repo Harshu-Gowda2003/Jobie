@@ -1,4 +1,4 @@
-package com.jobie.Repositry;
+package com.jobie.repository;
 
 public interface HelpDeskRepo {
 }
